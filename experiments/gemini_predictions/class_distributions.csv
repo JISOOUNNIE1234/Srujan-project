@@ -1,0 +1,16 @@
+image,class,pixel_count,percentage
+gemini_urban_street.jpg.jpg,Background,211870,80.822
+gemini_urban_street.jpg.jpg,Person,32696,12.473
+gemini_urban_street.jpg.jpg,Car,16962,6.47
+gemini_urban_street.jpg.jpg,Chair,0,0.0
+gemini_urban_street.jpg.jpg,Clock,616,0.235
+gemini_indoor_scene.jpg.jpg,Background,217997,83.159
+gemini_indoor_scene.jpg.jpg,Person,12119,4.623
+gemini_indoor_scene.jpg.jpg,Car,0,0.0
+gemini_indoor_scene.jpg.jpg,Chair,31290,11.936
+gemini_indoor_scene.jpg.jpg,Clock,738,0.282
+gemini_park_scene.jpg.jpg,Background,244895,93.42
+gemini_park_scene.jpg.jpg,Person,1492,0.569
+gemini_park_scene.jpg.jpg,Car,11953,4.56
+gemini_park_scene.jpg.jpg,Chair,2650,1.011
+gemini_park_scene.jpg.jpg,Clock,1154,0.44

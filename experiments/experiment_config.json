@@ -1,0 +1,21 @@
+{
+    "experiment": "Implementation 2 - U-Net ResNet34",
+    "architecture": "U-Net",
+    "encoder": "ResNet34",
+    "encoder_weights": "ImageNet",
+    "num_classes": 5,
+    "input_resolution": [
+        512,
+        512
+    ],
+    "batch_size": 4,
+    "epochs": 25,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "optimizer": "AdamW",
+    "loss": "Weighted Cross Entropy",
+    "train_images": 486,
+    "validation_images": 106,
+    "test_images": 108,
+    "seed": 42
+}

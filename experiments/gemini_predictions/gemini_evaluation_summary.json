@@ -1,0 +1,29 @@
+{
+    "model": "ResNet34 U-Net",
+    "checkpoint_epoch": 23,
+    "evaluation_type": "Qualitative generalisation",
+    "images": {
+        "indoor": {
+            "background": 83.159,
+            "person": 4.623,
+            "car": 0.0,
+            "chair": 11.936,
+            "clock": 0.282
+        },
+        "park": {
+            "background": 93.42,
+            "person": 0.569,
+            "car": 4.56,
+            "chair": 1.011,
+            "clock": 0.44
+        },
+        "urban": {
+            "background": 80.822,
+            "person": 12.473,
+            "car": 6.47,
+            "chair": 0.0,
+            "clock": 0.235
+        }
+    },
+    "limitation": "No ground-truth masks; pixel distributions are not accuracy metrics."
+}
